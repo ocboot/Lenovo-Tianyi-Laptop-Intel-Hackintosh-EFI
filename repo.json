@@ -1,0 +1,29 @@
+{
+  "repo": "Lenovo-Tianyi-Laptop-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Lenovo Tianyi Laptop Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo Tianyi Laptop Intel (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "lenovo",
+    "tianyi"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Lenovo/天逸/天逸 100-14IBD 15IBD",
+      "slug": "lenovo-100-14ibd-15ibd-efi",
+      "title_en": "Lenovo Tianyi 100-14IBD 15IBD",
+      "folder": "Lenovo-Tianyi-100-14IBD-15IBD",
+      "version": "1.0.8"
+    }
+  ]
+}
