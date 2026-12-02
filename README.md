@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **Lenovo Tianyi 100-14IBD 15IBD** — [EFI Download](https://github.com/ocboot/Lenovo-Tianyi-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Tianyi-100-14IBD-15IBD-EFI.7z) · [Details](https://ocboot.com/lenovo-100-14ibd-15ibd-efi/)
+- **Lenovo Tianyi 100-14IBD 15IBD** — [EFI Download](https://github.com/ocboot/Lenovo-Tianyi-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Tianyi-100-14IBD-15IBD-EFI.7z) · [Details](https://ocboot.com/lenovo-100-14ibd-15ibd-hackintosh-efi/)
 
 ## Installation Guide
 
